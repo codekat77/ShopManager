@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Pedidos Multi-Fabricante",
+  "description": "Sistema para gestionar pedidos de Payhip y distribuirlos automáticamente a diferentes fabricantes.",
+  "requestFramePermissions": []
+}
